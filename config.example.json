@@ -1,0 +1,7 @@
+{
+  "center": "千代田区",
+  "radius_km": 10,
+  "near_km": 8,
+  "max_age_days": 14,
+  "pages": 3
+}

@@ -1,0 +1,18 @@
+# 个人配置（含住址/邮编，绝不提交）
+config.json
+
+# 抓取缓存（几百 MB，且含第三方页面）
+cache/
+
+# 中间结果 + 历史库（含抓到的真实帖子内容）
+data/
+
+# 生成物
+report.html
+
+# 密钥 / 日志 / Python 缓存
+.env
+*.log
+logs/
+__pycache__/
+*.pyc
